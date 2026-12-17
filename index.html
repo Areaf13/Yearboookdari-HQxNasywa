@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#111111">
+  <title>Yearboook dari HQ x Nasywa</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="loginView" class="login-wrap">
+    <div class="login-card">
+      <img src="/hq-logo.webp" alt="HQ Design And Studio" class="login-logo">
+      <div class="eyebrow">HQ DESIGN AND STUDIO × NASYWA</div>
+      <h1>Yearboook</h1><p class="muted">Sistem dokumentasi foto yearbook</p>
+      <form id="loginForm">
+        <label>Username<input name="username" autocomplete="username" required value="HQ"></label>
+        <label>Password<input name="password" type="password" autocomplete="current-password" required placeholder="Masukkan password"></label>
+        <button class="btn primary full" type="submit">Masuk ke aplikasi</button>
+        <p id="loginError" class="error"></p>
+      </form>
+      <small>Secure workspace · HQ × Nasywa</small>
+    </div>
+  </div>
+
+  <div id="appView" class="app hidden">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><img src="/hq-logo.webp" alt=""><div><b>YEARBOOOK</b><small>HQ × NASYWA</small></div></div>
+      <nav>
+        <button class="nav active" data-page="dashboard">▦ <span>Dashboard</span></button>
+        <button class="nav" data-page="group">▣ <span>Photo Group</span></button>
+        <button class="nav" data-page="profiles">▤ <span>Photo Profil</span></button>
+        <button class="nav" data-page="categories">▦ <span>Kelas & Jurusan</span></button>
+        <button class="nav" data-page="users" data-admin>♙ <span>Pengguna</span></button>
+        <button class="nav" data-page="reports">▧ <span>Laporan & Drive</span></button>
+        <button class="nav" data-page="settings" data-admin>⚙ <span>Pengaturan</span></button>
+      </nav>
+      <div class="side-bottom"><div id="userLabel"></div><button id="logoutBtn" class="btn ghost full">Keluar ↗</button></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><button id="menuBtn" class="icon-btn" aria-label="Menu">☰</button><div><div class="eyebrow">HQ DESIGN AND STUDIO × NASYWA</div><h2 id="pageTitle">Dashboard</h2></div><div class="top-user" id="topUser"></div></header>
+      <section id="pageContent" class="content"></section>
+      <footer>© <span id="year"></span> HQ Design And Studio × Nasywa · Yearboook System</footer>
+    </main>
+  </div>
+  <div id="toast" class="toast"></div>
+  <div id="modalRoot"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
